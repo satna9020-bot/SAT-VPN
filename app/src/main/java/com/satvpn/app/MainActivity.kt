@@ -51,14 +51,14 @@ class MainActivity : Activity() {
             text = "CONNECT"
             textSize = 20f
             setTextColor(Color.WHITE)
+
             background = GradientDrawable().apply {
                 setColor(Color.rgb(0, 120, 220))
                 cornerRadius = 60f
             }
 
             setOnClickListener {
-                status.text =
-                    "VPN CORE NOT CONNECTED"
+                status.text = "VPN CORE NOT CONNECTED"
             }
         }
 
